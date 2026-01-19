@@ -1,0 +1,12 @@
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\domain\ActeNotarie.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\annotation\LogExecution.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\aspect\LoggingAspect.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\domain\Client.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\service\ActeNotarieService.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\exception\GlobalExceptionHandler.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\controller\ActeNotarieController.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\controller\ClientController.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\repository\ClientRepository.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\NotaryApplication.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\repository\ActeNotarieRepository.java
+C:\Users\Latitude 5550\Desktop\REST API\src\main\java\com\notary\service\ClientService.java
